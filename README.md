@@ -2,7 +2,7 @@
 
 Userscript Tampermonkey (obfuscated) untuk otomatisasi pengisian ASGDAR IGD, Form Draf e-IGD, Poli Umum, CPPT, Formulir Transfer Pasien (RM.19), dan Konsul DPJP pada SmartPlus.
 
-- **Versi terbaru:** `v3.20.51`
+- **Versi terbaru:** `v3.20.52`
 - **Proteksi akses:** Memerlukan **OTP 6 digit dari Admin** per sesi (masa aktif **8 jam** per login, terikat Device ID).
 
 ## Instalasi 1-Klik (Tampermonkey)
